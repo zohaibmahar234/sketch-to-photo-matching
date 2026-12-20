@@ -1,0 +1,7 @@
+torch>=2.1
+numpy
+# needed only for the real CUFS pipeline (dataset.py image loading, preprocess.py), not demo.py
+pillow
+facenet-pytorch
+opencv-python-headless
+mediapipe
