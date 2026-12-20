@@ -5,3 +5,5 @@ pillow
 facenet-pytorch
 opencv-python-headless
 mediapipe
+gradio
+streamlit
